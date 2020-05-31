@@ -1,23 +1,23 @@
 ## Index
-- casecmp
-- cat
-- chomp
-- chop
-- chr
-- cmp
-- find
-- gsub
-- join
-- len
-- match
-- ord
-- rev_split
-- split
-- sub
-- to_lower
-- to_number
-- to_symbol
-- to_upper
+- [casecmp](#casecmp-str-str)
+- [cat](#cat-list)
+- [chomp](#chomp-str)
+- [chop](#chop-str)
+- [chr](#chr-num)
+- [cmp](#cmp-str-str)
+- [find](#find-re-or-str-str)
+- [gsub](#gsub-re-fn-str)
+- [join](#join-sep-list)
+- [len](#len-str)
+- [match](#match-re-str)
+- [ord](#ord-char)
+- [rev_split](#rev_split-re-str)
+- [split](#split-re-str)
+- [sub](#sub-str-range)
+- [to_lower](#to_lower-str)
+- [to_number](#to_number-string)
+- [to_symbol](#to_symbol-string)
+- [to_upper](#to_upper-str)
 
 ---
 #### `casecmp <str> <str>`
