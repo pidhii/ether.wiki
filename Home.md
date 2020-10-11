@@ -6,4 +6,4 @@
 - Exceptions
 - [Builtin operators](https://github.com/pidhii/ether/wiki/Builtin-Operators)
 - Builtin functions
-- Builtin modules
+- [Available modules](https://github.com/pidhii/ether/wiki/Available-Modules)
