@@ -4,6 +4,6 @@
 - Builtin data types
 - Syntax
 - Exceptions
-- Builtin operators
+- [Builtin operators](https://github.com/pidhii/ether/wiki/Builtin-Operators)
 - Builtin functions
 - Builtin modules
