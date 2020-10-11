@@ -1,1 +1,5 @@
-Welcome to the ether wiki!
+- Builtin data types
+- Syntax
+- Exceptions
+- Builtin operators
+- Builtin functions
